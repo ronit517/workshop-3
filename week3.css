@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #111; /* Black background */
+    color: white;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #ff2e2e; /* Red headings */
+}
+
+.box {
+    background: #1a1a1a;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ff2e2e;
+    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* INPUT FIELD COLORS SWAPPED */
+form input {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+    border: 1px solid black; /* Black border */
+    background: #ff2e2e;     /* Red background */
+    color: black;            /* Black text */
+    border-radius: 4px;
+}
+
+/* Search bar also swapped */
+#search-input {
+    width: 300px;
+    background: #ff2e2e;  /* Red background */
+    color: black;         /* Black text */
+    border: 1px solid black;
+    padding: 8px;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+/* Button inside form */
+form button {
+    width: 100%;
+    padding: 8px;
+    background: black;
+    color: #ff2e2e;
+    font-weight: bold;
+    border: 1px solid #ff2e2e;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #333;
+}
+
+#movie-list {
+    max-width: 600px;
+    margin: auto;
+}
+
+.movie-item {
+    background: #1a1a1a;
+    padding: 12px;
+    border: 1px solid #ff2e2e;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    color: white;
+}
+
+/* Movie buttons */
+.movie-item button {
+    margin-right: 5px;
+    padding: 5px 8px;
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+    font-weight: bold;
+    color: black;
+}
+
+/* Edit button – orange */
+.movie-item button:first-of-type {
+    background: #ff9800;
+}
+
+/* Delete button – red */
+.movie-item button:last-of-type {
+    background: #ff2e2e;
+}
+
+.movie-item button:hover {
+    opacity: 0.85;
+}
